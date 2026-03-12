@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "zc-zam-service",
+	"name": "ip-city-lookup",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-03-01",
 	"observability": {
@@ -12,6 +12,9 @@
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"r2_buckets": [
+		{ "binding": "GEODATA_BUCKET", "bucket_name": "zam-geodata" }
 	]
 	/**
 	 * Smart Placement
@@ -30,6 +33,7 @@
 	 * Note: Use secrets to store sensitive data.
 	 * https://developers.cloudflare.com/workers/configuration/secrets/
 	 */
+	// MAXMIND_ACCOUNT_ID and MAXMIND_LICENSE_KEY are set as secrets in the Cloudflare dashboard
 	// "vars": {  "MY_VARIABLE": "production_value" }
 	/**
 	 * Static Assets

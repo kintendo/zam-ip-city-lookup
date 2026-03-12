@@ -16,6 +16,7 @@
 		"wrangler": "^4.71.0"
 	},
 	"dependencies": {
+		"maxmind": "^5.0.5",
 		"zod": "^4.3.6"
 	}
 }

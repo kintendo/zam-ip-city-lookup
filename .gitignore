@@ -158,6 +158,9 @@ dist
 .yarn/install-state.gz
 .pnp.\*
 
+# MaxMind database
+*.mmdb
+
 # wrangler project
 
 .dev.vars*
